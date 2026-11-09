@@ -1,8 +1,17 @@
 cask "windowshade" do
-  version "1.0.20"
-  sha256 "d640315731e33b878e0dc1741b172c705bab02c734802c66f71f66ce00fb73fc"
+  version "1.0.21"
 
-  url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}.zip"
+  on_arm do
+    sha256 "5044aa098d2de501571381b07a27c9cbb3affa8ff26ed0063e034d8b45938c27"
+
+    url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}.zip"
+  end
+  on_intel do
+    sha256 "b90c3a0723c72183d96632c7282ebe71dfcc528083537c9f2ed89d24dda7be35"
+
+    url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}-intel.zip"
+  end
+
   name "WindowShade"
   desc "Roll a window up into its title bar and keep its place"
   homepage "https://windowshade.aaronlau.me/"
@@ -13,7 +22,6 @@ cask "windowshade" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "WindowShade.app"
