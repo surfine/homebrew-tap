@@ -1,15 +1,16 @@
 cask "windowshade" do
-  version "1.0.21"
+  # 版本号取发布 tag：包名里仍是 1.0.21，tag 是 1.0.21.1（同一天重发，build 20261110.01）。
+  version "1.0.21.1"
 
   on_arm do
-    sha256 "5044aa098d2de501571381b07a27c9cbb3affa8ff26ed0063e034d8b45938c27"
+    sha256 "58aade88c8ca8786ef73d605408c7fb9786015781e81c3fd6dd15421f6a14be1"
 
-    url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}.zip"
+    url "https://github.com/surfine/WindowShade/releases/download/v1.0.21.1/WindowShade-v1.0.21.zip"
   end
   on_intel do
-    sha256 "b90c3a0723c72183d96632c7282ebe71dfcc528083537c9f2ed89d24dda7be35"
+    sha256 "8705170fd2874a8bea7ab49dec1a3173435d3258427a794da25653c7399cacbb"
 
-    url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}-intel.zip"
+    url "https://github.com/surfine/WindowShade/releases/download/v1.0.21.1/WindowShade-v1.0.21-intel.zip"
   end
 
   name "WindowShade"
