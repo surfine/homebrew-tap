@@ -1,13 +1,13 @@
 cask "windowshade" do
-  version "1.0.22"
+  version "1.0.23"
 
   on_arm do
-    sha256 "62a6d4649a045c33bc38919406d8f51fb77d1809da926af01e444e88113b0870"
+    sha256 "6a1b58c089d34c4d46d6bf9d6dbfe0da548fc1e79e15eb0216362cd8f13fc5ac"
 
     url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}.zip"
   end
   on_intel do
-    sha256 "b30f07cb4283d1751550d9e5231164e77d21e00a969b95f6b909925c748e981a"
+    sha256 "e6d091f4132f7982ba939c5f572f8aaae3abea389affbd84253fd33da9cc6bd4"
 
     url "https://github.com/surfine/WindowShade/releases/download/v#{version}/WindowShade-v#{version}-intel.zip"
   end
